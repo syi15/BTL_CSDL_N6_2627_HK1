@@ -1,0 +1,36 @@
+﻿psql.exe : psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:14: NOTICE:  TEST 1 PASS [PK - 23505]: 
+duplicate key value violates unique constraint "chi_tiet_don_hang_pkey"
+At line:24 char:16
++ ...      $out = & "$pgbin\psql.exe" -h 127.0.0.1 -p 5433 -U postgres -d f ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (psql:c:/Users/A..._don_hang_pkey":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:24: NOTICE:  TEST 2 PASS [FK - 23503]: insert or 
+update on table "mon_an" violates foreign key constraint "mon_an_ma_nha_hang_fkey"
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:34: NOTICE:  TEST 3 PASS [UQ - 23505]: duplicate 
+key value violates unique constraint "tai_xe_bien_so_xe_key"
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:44: NOTICE:  TEST 4 PASS [NN - 23502]: null value 
+in column "ho_ten" of relation "nguoi_dung" violates not-null constraint
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:54: NOTICE:  TEST 5 PASS [CK - 23514]: new row 
+for relation "mon_an" violates check constraint "mon_an_don_gia_check"
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:72: NOTICE:  TEST 6 PASS [DF]: Giá trị mặc định 
+trang_thai_phuc_vu = ConMon
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:83: NOTICE:  TEST 7 PASS [QT-09 - P0001]: Vi phạm 
+QT-09: Món ăn (12) không thuộc nhà hàng (1) của đơn hàng (1)
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:92: NOTICE:  TEST 8 PASS [QT-15 - 23505]: 
+duplicate key value violates unique constraint "uq_tai_xe_dang_giao"
+DO
+DO
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:103: NOTICE:  TEST 9 PASS [QT-19 - P0001]: Vi 
+phạm QT-19: Chỉ đơn hàng HoanThanh mới được đánh giá (hiện tại: DangGiao)
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/03_constraint_tests.sql:113: NOTICE:  TEST 10 PASS [QT-14 - P0001]: Vi 
+phạm QT-14: Tài xế (6) không ở trạng thái SanSang (hiện tại: NgoaiTuyen)
+DO

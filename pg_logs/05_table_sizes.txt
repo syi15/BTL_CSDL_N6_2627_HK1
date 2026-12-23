@@ -1,0 +1,15 @@
+﻿     tablename     | data_size  | index_size | total_size 
+-------------------+------------+------------+------------
+ chi_tiet_don_hang | 17 MB      | 11 MB      | 27 MB
+ don_hang          | 11 MB      | 8216 kB    | 19 MB
+ nguoi_dung        | 1440 kB    | 1544 kB    | 3024 kB
+ mon_an            | 1064 kB    | 760 kB     | 1864 kB
+ khach_hang        | 776 kB     | 480 kB     | 1288 kB
+ tai_xe            | 136 kB     | 208 kB     | 376 kB
+ nha_hang          | 56 kB      | 32 kB      | 120 kB
+ danh_muc_mon      | 8192 bytes | 16 kB      | 64 kB
+ danh_gia          | 0 bytes    | 16 kB      | 24 kB
+ thanh_toan        | 0 bytes    | 24 kB      | 24 kB
+ khuyen_mai        | 0 bytes    | 16 kB      | 16 kB
+(11 rows)
+

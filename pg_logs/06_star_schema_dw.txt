@@ -1,0 +1,134 @@
+﻿CREATE SCHEMA
+DROP TABLE
+psql.exe : psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:7: NOTICE:  table 
+"fact_chi_tiet_dat_mon" does not exist, skipping
+At line:24 char:16
++ ...      $out = & "$pgbin\psql.exe" -h 127.0.0.1 -p 5433 -U postgres -d f ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (psql:c:/Users/A...exist, skipping:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:8: NOTICE:  table "dim_thoi_gian" does not exist, 
+skipping
+DROP TABLE
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:9: NOTICE:  table "dim_khach_hang" does not exist, 
+skipping
+DROP TABLE
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:10: NOTICE:  table "dim_nha_hang" does not exist, 
+skipping
+DROP TABLE
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:11: NOTICE:  table "dim_mon_an" does not exist, 
+skipping
+DROP TABLE
+DROP TABLE
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:12: NOTICE:  table "dim_tai_xe" does not exist, 
+skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/06_star_schema_dw.sql:13: NOTICE:  table "dim_khuyen_mai" does not exist, 
+skipping
+DROP TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 16
+INSERT 0 20
+INSERT 0 10
+INSERT 0 36
+INSERT 0 7
+INSERT 0 8
+INSERT 0 55
+ nam  | quy | thang | so_don | tong_mon_ban | tong_doanh_thu_mon | tong_giam_gia | tong_doanh_thu_thuan 
+------+-----+-------+--------+--------------+--------------------+---------------+----------------------
+ 2026 |   4 |    12 |     25 |           55 |         3359000.00 |     406600.00 |           2952400.00
+ 2026 |   4 |       |     25 |           55 |         3359000.00 |     406600.00 |           2952400.00
+ 2026 |     |       |     25 |           55 |         3359000.00 |     406600.00 |           2952400.00
+      |     |       |     25 |           55 |         3359000.00 |     406600.00 |           2952400.00
+(4 rows)
+
+    khu_vuc     |  danh_muc_cha   | tong_so_luong | doanh_thu  | doanh_thu_thuan 
+----------------+-----------------+---------------+------------+-----------------
+ Cầu Giấy       | TẤT CẢ DANH MỤC |            12 | 1422000.00 |      1205800.00
+ Cầu Giấy       | Đồ ăn nhanh     |            10 | 1132000.00 |       961156.80
+ Cầu Giấy       | Món chính       |             2 |  290000.00 |       244643.20
+ Hai Bà Trưng   | TẤT CẢ DANH MỤC |             4 |  210000.00 |       190000.00
+ Hai Bà Trưng   | Bún - Phở - Mì  |             4 |  210000.00 |       190000.00
+ Hoàn Kiếm      | TẤT CẢ DANH MỤC |            13 |  525000.00 |       505000.00
+ Hoàn Kiếm      | Bún - Phở - Mì  |             6 |  310000.00 |       291818.18
+ Hoàn Kiếm      | Món chính       |             4 |  170000.00 |       170000.00
+ Hoàn Kiếm      | Đồ ăn nhanh     |             3 |   45000.00 |        43181.82
+ Hoàng Mai      | TẤT CẢ DANH MỤC |             8 |  334000.00 |       308600.00
+ Hoàng Mai      | Trà sữa         |             6 |  244000.00 |       227600.00
+ Hoàng Mai      | Đồ uống         |             2 |   90000.00 |        81000.00
+ Thanh Xuân     | TẤT CẢ DANH MỤC |            14 |  748000.00 |       638000.00
+ Thanh Xuân     | Món chính       |            11 |  613000.00 |       519564.42
+ Thanh Xuân     | Đồ ăn nhanh     |             3 |  135000.00 |       118435.58
+ Đống Đa        | TẤT CẢ DANH MỤC |             4 |  120000.00 |       105000.00
+ Đống Đa        | Đồ ăn nhanh     |             4 |  120000.00 |       105000.00
+ TẤT CẢ KHU VỰC | TẤT CẢ DANH MỤC |            55 | 3359000.00 |      2952400.00
+ TẤT CẢ KHU VỰC | Đồ ăn nhanh     |            20 | 1432000.00 |      1227774.20
+ TẤT CẢ KHU VỰC | Món chính       |            17 | 1073000.00 |       934207.62
+ TẤT CẢ KHU VỰC | Bún - Phở - Mì  |            10 |  520000.00 |       481818.18
+ TẤT CẢ KHU VỰC | Trà sữa         |             6 |  244000.00 |       227600.00
+ TẤT CẢ KHU VỰC | Đồ uống         |             2 |   90000.00 |        81000.00
+(23 rows)
+
+ hang_thanh_vien |      ten_nha_hang       | doanh_thu | thu_hang_trong_hang 
+-----------------+-------------------------+-----------+---------------------
+ Bac             | Pizza 4Ps Mini          | 640000.00 |                   1
+ Bac             | Gà Rán Popeyes Cầu Giấy | 288000.00 |                   2
+ Bac             | Cơm Tấm Sườn Cốt Lết    | 208000.00 |                   3
+ Bac             | Bún Chả Hàng Quạt       | 105000.00 |                   4
+ Bac             | Bánh Mì Hội An Phố      |  60000.00 |                   5
+ Dong            | Bún Bò Huế Ngự Bình     | 210000.00 |                   1
+ Dong            | Mì Cay Seoul Thanh Xuân | 163000.00 |                   2
+ Dong            | Trà Sữa Tocotoco TLU    | 160000.00 |                   3
+ Dong            | Phở Thìn Bờ Hồ          | 110000.00 |                   4
+ Dong            | Bún Chả Hàng Quạt       |  90000.00 |                   5
+ KimCuong        | Pizza 4Ps Mini          | 330000.00 |                   1
+ KimCuong        | Mì Cay Seoul Thanh Xuân | 163000.00 |                   2
+ KimCuong        | Cơm Tấm Sườn Cốt Lết    | 110000.00 |                   3
+ KimCuong        | Trà Sữa Tocotoco TLU    |  90000.00 |                   4
+ Vang            | Phở Thìn Bờ Hồ          | 220000.00 |                   1
+ Vang            | Gà Rán Popeyes Cầu Giấy | 164000.00 |                   2
+ Vang            | Mì Cay Seoul Thanh Xuân | 104000.00 |                   3
+ Vang            | Trà Sữa Tocotoco TLU    |  84000.00 |                   4
+ Vang            | Bánh Mì Hội An Phố      |  60000.00 |                   5
+(19 rows)
+
+       nhom_don        |  ma_code   | so_don | doanh_thu_truoc_giam | tong_tien_giam | doanh_thu_thuan 
+-----------------------+------------+--------+----------------------+----------------+-----------------
+ Có dùng khuyến mãi    | VIP50K     |      3 |            970000.00 |      150000.00 |       820000.00
+ Có dùng khuyến mãi    | GIAM20K    |      4 |            464000.00 |       80000.00 |       384000.00
+ Có dùng khuyến mãi    | CHAOBAO    |      2 |            326000.00 |       60000.00 |       266000.00
+ Có dùng khuyến mãi    | GIAM15PT   |      2 |            308000.00 |       46200.00 |       261800.00
+ Có dùng khuyến mãi    | TRASUA10   |      3 |            254000.00 |       25400.00 |       228600.00
+ Có dùng khuyến mãi    | FREESHIP15 |      3 |            273000.00 |       45000.00 |       228000.00
+ Có dùng khuyến mãi    | TẤT CẢ MÃ  |     17 |           2595000.00 |      406600.00 |      2188400.00
+ Không dùng khuyến mãi | KHONG_MA   |      8 |            764000.00 |           0.00 |       764000.00
+ Không dùng khuyến mãi | TẤT CẢ MÃ  |      8 |            764000.00 |           0.00 |       764000.00
+ TỔNG CỘNG             | TẤT CẢ MÃ  |     25 |           3359000.00 |      406600.00 |      2952400.00
+(10 rows)
+
+ hang_thanh_vien |  loai_ngay  | so_don | doanh_thu  
+-----------------+-------------+--------+------------
+ Bac             | Cuối tuần   |      2 |  208000.00
+ Bac             | Ngày thường |      6 | 1093000.00
+ Dong            | Cuối tuần   |      3 |  353000.00
+ Dong            | Ngày thường |      4 |  380000.00
+ KimCuong        | Cuối tuần   |      1 |  163000.00
+ KimCuong        | Ngày thường |      3 |  530000.00
+ Vang            | Cuối tuần   |      1 |  110000.00
+ Vang            | Ngày thường |      5 |  522000.00
+(8 rows)
+
+        loai_xe        |     ho_ten      | so_don_hoan_thanh | tong_phi_ship | doanh_thu_thuan_giao 
+-----------------------+-----------------+-------------------+---------------+----------------------
+ Xe máy Honda Vision   | Lê Văn Dũng     |                 7 |     111000.00 |            837800.00
+ Xe máy Honda Wave     | Nguyễn Văn Tài  |                 7 |     110000.00 |            726600.00
+ Xe máy Honda AirBlade | Hoàng Văn Phong |                 6 |      92000.00 |            760000.00
+ Xe máy Yamaha Exciter | Đỗ Mạnh Cường   |                 5 |      85000.00 |            628000.00
+(4 rows)
+

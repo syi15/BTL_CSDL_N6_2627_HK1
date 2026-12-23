@@ -1,0 +1,47 @@
+﻿psql.exe : psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:8: NOTICE:  table "danh_gia" does not exist, 
+skipping
+At line:24 char:16
++ ...      $out = & "$pgbin\psql.exe" -h 127.0.0.1 -p 5433 -U postgres -d f ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (psql:c:/Users/A...exist, skipping:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+DROP TABLE
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:9: NOTICE:  table "thanh_toan" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:10: NOTICE:  table "chi_tiet_don_hang" does not exist, skipping
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+DROP TABLE
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:11: NOTICE:  table "don_hang" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:12: NOTICE:  table "khuyen_mai" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:13: NOTICE:  table "mon_an" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:14: NOTICE:  table "danh_muc_mon" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:15: NOTICE:  table "tai_xe" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:16: NOTICE:  table "nha_hang" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:17: NOTICE:  table "khach_hang" does not exist, skipping
+psql:c:/Users/Asu/Desktop/CSDL-o6-master/sql/01_ddl.sql:18: NOTICE:  table "nguoi_dung" does not exist, skipping
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE FUNCTION
+CREATE TRIGGER

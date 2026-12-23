@@ -1,0 +1,202 @@
+﻿ ma_don_hang | ma_nha_hang |    thoi_gian_dat    | tong_tien | trang_thai_don 
+-------------+-------------+---------------------+-----------+----------------
+          24 |          10 | 2026-12-14 19:15:00 | 119000.00 | HoanThanh
+          16 |           4 | 2026-12-09 15:00:00 |  90600.00 | HoanThanh
+           1 |           1 | 2026-12-01 08:15:00 | 105000.00 | HoanThanh
+(3 rows)
+
+ ma_mon |             ten_mon             |  don_gia  | trang_thai_phuc_vu 
+--------+---------------------------------+-----------+--------------------
+     28 | Pizza Hải sản Pesto             | 185000.00 | ConMon
+     27 | Pizza Margherita 4 loại phô mai | 165000.00 | ConMon
+     29 | Mì Ý sốt cua kem                | 145000.00 | ConMon
+     16 | Combo Gà giòn 2 miếng + Pepsi   |  89000.00 | ConMon
+     18 | Gà không xương 5 miếng          |  75000.00 | ConMon
+      3 | Phở đặc biệt đầy đủ             |  70000.00 | ConMon
+     26 | Bún bò đặc biệt tô lớn          |  68000.00 | ConMon
+      6 | Bún chả đặc biệt + nem          |  60000.00 | ConMon
+     34 | Mì cay hải sản cấp độ 2         |  59000.00 | ConMon
+     17 | Burger Gà Cajun                 |  55000.00 | ConMon
+     24 | Bún bò Huế giò heo              |  55000.00 | ConMon
+      8 | Cơm tấm sườn bì chả             |  55000.00 | ConMon
+     35 | Mì cay bò Mỹ cấp độ 1           |  55000.00 | ConMon
+      1 | Phở bò tái lăn                  |  55000.00 | ConMon
+     25 | Bún bò Huế tái nạm              |  50000.00 | ConMon
+     10 | Cơm gà xối mỡ                   |  50000.00 | ConMon
+      2 | Phở bò chín nạm                 |  50000.00 | ConMon
+(17 rows)
+
+ ma_danh_muc | cap_do |                  duong_dan                  
+-------------+--------+---------------------------------------------
+           1 |      1 | Món chính
+           6 |      2 | Món chính -> Bún - Phở - Mì
+          11 |      3 | Món chính -> Bún - Phở - Mì -> Phở & Bún bò
+           5 |      2 | Món chính -> Cơm
+           4 |      1 | Tráng miệng
+           2 |      1 | Đồ uống
+           8 |      2 | Đồ uống -> Cà phê
+           7 |      2 | Đồ uống -> Trà sữa
+          12 |      3 | Đồ uống -> Trà sữa -> Trà sữa topping
+           3 |      1 | Đồ ăn nhanh
+          10 |      2 | Đồ ăn nhanh -> Bánh mì
+           9 |      2 | Đồ ăn nhanh -> Gà rán & Pizza
+(12 rows)
+
+ ma_nha_hang |      ten_nha_hang       | so_don_hoan_thanh | tong_doanh_thu 
+-------------+-------------------------+-------------------+----------------
+           8 | Pizza 4Ps Mini          |                 3 |      880000.00
+           5 | Gà Rán Popeyes Cầu Giấy |                 3 |      436800.00
+          10 | Mì Cay Seoul Thanh Xuân |                 3 |      415000.00
+           4 | Trà Sữa Tocotoco TLU    |                 4 |      368600.00
+           1 | Phở Thìn Bờ Hồ          |                 3 |      355000.00
+           3 | Cơm Tấm Sườn Cốt Lết    |                 3 |      313000.00
+           7 | Bún Bò Huế Ngự Bình     |                 2 |      225000.00
+           2 | Bún Chả Hàng Quạt       |                 2 |      225000.00
+(8 rows)
+
+ ma_mon |            ten_mon             |      ten_nha_hang       | tong_so_luong | thu_hang 
+--------+--------------------------------+-------------------------+---------------+----------
+     34 | Mì cay hải sản cấp độ 2        | Mì Cay Seoul Thanh Xuân |             5 |        1
+      5 | Bún chả thịt nướng             | Bún Chả Hàng Quạt       |             4 |        2
+      8 | Cơm tấm sườn bì chả            | Cơm Tấm Sườn Cốt Lết    |             4 |        2
+      1 | Phở bò tái lăn                 | Phở Thìn Bờ Hồ          |             4 |        2
+     13 | Trà sữa Panda 2 loại trân châu | Trà Sữa Tocotoco TLU    |             4 |        2
+(5 rows)
+
+      ten_nha_hang       | so_don_hoan_thanh | so_luot_danh_gia | diem_trung_binh 
+-------------------------+-------------------+------------------+-----------------
+ Bún Bò Huế Ngự Bình     |                 2 |                1 |            5.00
+ Pizza 4Ps Mini          |                 3 |                3 |            5.00
+ Cơm Tấm Sườn Cốt Lết    |                 3 |                1 |            5.00
+ Phở Thìn Bờ Hồ          |                 3 |                1 |            5.00
+ Trà Sữa Tocotoco TLU    |                 4 |                3 |            4.67
+ Gà Rán Popeyes Cầu Giấy |                 3 |                2 |            4.50
+ Bún Chả Hàng Quạt       |                 2 |                1 |            4.00
+ Mì Cay Seoul Thanh Xuân |                 3 |                3 |            4.00
+ Bánh Mì Hội An Phố      |                 2 |                0 |                
+(9 rows)
+
+  ma_code   |  loai_giam   | gia_tri_giam | don_toi_thieu | luot_con_lai 
+------------+--------------+--------------+---------------+--------------
+ CHAOBAO    | SoTienCoDinh |     30000.00 |     120000.00 |          195
+ GIAM20K    | SoTienCoDinh |     20000.00 |      80000.00 |          490
+ FREESHIP15 | SoTienCoDinh |     15000.00 |      50000.00 |          988
+ GIAM15PT   | PhanTram     |        15.00 |     100000.00 |          292
+ TRASUA10   | PhanTram     |        10.00 |      60000.00 |          394
+(5 rows)
+
+ ma_tai_xe |     ho_ten      | bien_so_xe |        loai_xe        
+-----------+-----------------+------------+-----------------------
+         1 | Nguyễn Văn Tài  | 29B1-11111 | Xe máy Honda Wave
+         3 | Lê Văn Dũng     | 29C1-33333 | Xe máy Honda Vision
+         5 | Hoàng Văn Phong | 29E1-55555 | Xe máy Honda AirBlade
+         7 | Đỗ Mạnh Cường   | 29G1-77777 | Xe máy Yamaha Exciter
+(4 rows)
+
+ phuong_thuc | so_giao_dich | tong_tien_thanh_cong | tong_tien_hoan 
+-------------+--------------+----------------------+----------------
+ ViDienTu    |           14 |           1662400.00 |      120000.00
+ ChuyenKhoan |            8 |           1152000.00 |              0
+ TienMat     |           10 |            781000.00 |              0
+(3 rows)
+
+ ma_don_hang |      ten_mon       | don_gia_dat | don_gia_hien_tai | chenh_lech 
+-------------+--------------------+-------------+------------------+------------
+           1 | Phở bò tái lăn     |    50000.00 |         55000.00 |    5000.00
+           2 | Bún chả thịt nướng |    40000.00 |         45000.00 |    5000.00
+(2 rows)
+
+ ma_khach_hang |         ho_ten          | hang_thanh_vien | tong_chi_tieu | ty_le_phan_tram 
+---------------+-------------------------+-----------------+---------------+-----------------
+             3 | Lê Thị Thu Hà           | KimCuong        |     506000.00 |           15.10
+             1 | Nguyễn Việt Cường       | Vang            |     314600.00 |            9.39
+            15 | Trịnh Quốc Bảo          | Bac             |     300000.00 |            8.95
+             8 | Bùi Thanh Thảo          | Bac             |     280000.00 |            8.36
+             2 | Trần Minh Anh           | Bac             |     259000.00 |            7.73
+            13 | Lý Hoàng Nam            | Vang            |     157400.00 |            4.70
+             9 | Ngô Tuấn Hưng           | Dong            |     148000.00 |            4.42
+            18 | Mai Bảo Trâm            | KimCuong        |     148000.00 |            4.42
+             5 | Hoàng Gia Huy           | Bac             |     140400.00 |            4.19
+            10 | Đỗ Hải Yến              | Vang            |     125000.00 |            3.73
+            19 | Tạ Hữu Phước            | Dong            |     125000.00 |            3.73
+            14 | Phan Mai Phương         | Dong            |     120000.00 |            3.58
+            16 | Dương Khánh Chi         | Dong            |     105000.00 |            3.13
+             7 | Đặng Quang Minh         | Dong            |     105000.00 |            3.13
+            11 | Tống Đức Nguyên         | Bac             |     103000.00 |            3.07
+            20 | Lưu Bích Ngọc           | Bac             |     100000.00 |            2.98
+            12 | Nguyễn Xuân Thành Trung | Dong            |      95000.00 |            2.84
+             4 | Phạm Đức Long           | Dong            |      87000.00 |            2.60
+             6 | Vũ Ngọc Linh            | Vang            |      72000.00 |            2.15
+            17 | Chu Văn Kiên            | Bac             |      60000.00 |            1.79
+(20 rows)
+
+ ma_don_hang |     ten_khach_hang      |      ten_nha_hang       |    thoi_gian_dat    
+-------------+-------------------------+-------------------------+---------------------
+          23 | Lưu Bích Ngọc           | Cơm Tấm Sườn Cốt Lết    | 2026-12-13 12:25:00
+          22 | Tạ Hữu Phước            | Phở Thìn Bờ Hồ          | 2026-12-13 09:00:00
+          19 | Dương Khánh Chi         | Bún Chả Hàng Quạt       | 2026-12-11 11:50:00
+          20 | Chu Văn Kiên            | Bánh Mì Hội An Phố      | 2026-12-11 08:05:00
+          17 | Trần Minh Anh           | Gà Rán Popeyes Cầu Giấy | 2026-12-09 18:10:00
+          14 | Phan Mai Phương         | Bún Bò Huế Ngự Bình     | 2026-12-07 12:00:00
+          12 | Nguyễn Xuân Thành Trung | Trà Sữa Tocotoco TLU    | 2026-12-06 14:10:00
+          11 | Tống Đức Nguyên         | Cơm Tấm Sườn Cốt Lết    | 2026-12-06 11:40:00
+          10 | Đỗ Hải Yến              | Phở Thìn Bờ Hồ          | 2026-12-05 08:50:00
+           6 | Vũ Ngọc Linh            | Bánh Mì Hội An Phố      | 2026-12-03 07:30:00
+(10 rows)
+
+ ma_tai_xe |     ho_ten      | bien_so_xe | so_don_da_giao | tong_phi_ship 
+-----------+-----------------+------------+----------------+---------------
+         3 | Lê Văn Dũng     | 29C1-33333 |              7 |     111000.00
+         1 | Nguyễn Văn Tài  | 29B1-11111 |              7 |     110000.00
+         5 | Hoàng Văn Phong | 29E1-55555 |              6 |      92000.00
+         7 | Đỗ Mạnh Cường   | 29G1-77777 |              5 |      85000.00
+         6 | Vũ Minh Hiếu    | 29F1-66666 |              0 |             0
+         2 | Trần Đức Thắng  | 29B1-22222 |              0 |             0
+         4 | Phạm Thành Đạt  | 29D1-44444 |              0 |             0
+(7 rows)
+
+ ma_don_hang |     ten_nha_hang     |    thoi_gian_dat    |              ly_do_huy              | phuong_thuc | trang_thai_tt 
+-------------+----------------------+---------------------+-------------------------------------+-------------+---------------
+          31 | Bún Bò Huế Ngự Bình  | 2026-12-14 10:00:00 | Khách đặt nhầm địa chỉ giao hàng    | ViDienTu    | HoanTien
+          32 | Trà Sữa Tocotoco TLU | 2026-12-15 14:30:00 | Nhà hàng quá tải tạm ngưng nhận đơn | TienMat     | ChoThanhToan
+(2 rows)
+
+ ma_nguoi_dung |     ho_ten      |      email      | so_nha_hang 
+---------------+-----------------+-----------------+-------------
+            28 | Hoàng Thu Trang | chuhan8@food.vn |           2
+            21 | Nguyễn Văn Hùng | chuhan1@food.vn |           2
+(2 rows)
+
+ ma_khach_hang |      ho_ten       | so_don_hoan_thanh | tong_chi_tieu 
+---------------+-------------------+-------------------+---------------
+             3 | Lê Thị Thu Hà     |                 3 |     506000.00
+             1 | Nguyễn Việt Cường |                 3 |     314600.00
+             2 | Trần Minh Anh     |                 2 |     259000.00
+(3 rows)
+
+ ma_don_hang |      ten_nha_hang       | tong_tien 
+-------------+-------------------------+-----------
+          15 | Pizza 4Ps Mini          | 300000.00
+          18 | Pizza 4Ps Mini          | 300000.00
+           8 | Pizza 4Ps Mini          | 280000.00
+          13 | Gà Rán Popeyes Cầu Giấy | 157400.00
+          21 | Mì Cay Seoul Thanh Xuân | 148000.00
+           9 | Mì Cay Seoul Thanh Xuân | 148000.00
+           5 | Gà Rán Popeyes Cầu Giấy | 140400.00
+          17 | Gà Rán Popeyes Cầu Giấy | 139000.00
+(8 rows)
+
+ ma_nha_hang |      ten_nha_hang       
+-------------+-------------------------
+           1 | Phở Thìn Bờ Hồ
+           2 | Bún Chả Hàng Quạt
+           3 | Cơm Tấm Sườn Cốt Lết
+           5 | Gà Rán Popeyes Cầu Giấy
+           6 | Bánh Mì Hội An Phố
+           7 | Bún Bò Huế Ngự Bình
+          10 | Mì Cay Seoul Thanh Xuân
+(7 rows)
+
+BEGIN
+DO
+ROLLBACK
